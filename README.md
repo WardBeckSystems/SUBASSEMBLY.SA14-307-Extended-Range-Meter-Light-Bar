@@ -22,7 +22,7 @@ Drawing numbers read `14-307-tt-sss`: tt the kind of drawing (02 schematic, 06 c
 
 ### SA14-307
 
-- [1996 - M445 - B 14-307-02-001 - SA14-307 EXTENDED RANGE METER LIGHT BAR - SCHEMATIC.jpg](https://github.com/WardBeckSystems/MODULES.METER.M445-Extended-Range-Meter/blob/HEAD/SCHEMATICS/1996%20-%20M445%20-%20B%2014-307-02-001%20-%20SA14-307%20EXTENDED%20RANGE%20METER%20LIGHT%20BAR%20-%20SCHEMATIC.jpg) · `MODULES.METER.M445-Extended-Range-Meter`
+- [1996 - M445 - [DWG 14-307-02-001] - SA14-307 EXTENDED RANGE METER LIGHT BAR - SCHEMATIC.jpg](https://github.com/WardBeckSystems/MODULES.METER.M445-Extended-Range-Meter/blob/HEAD/SCHEMATICS/1996%20-%20M445%20-%20%5BDWG%2014-307-02-001%5D%20-%20SA14-307%20EXTENDED%20RANGE%20METER%20LIGHT%20BAR%20-%20SCHEMATIC.jpg) · `MODULES.METER.M445-Extended-Range-Meter`
 
 ---
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
